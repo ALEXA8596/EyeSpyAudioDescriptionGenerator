@@ -1,0 +1,8 @@
+node_modules
+*.csv
+service-account.json
+.env
+/archive
+/audioData
+/podcasts
+package-lock.json
